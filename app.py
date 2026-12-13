@@ -2,6 +2,10 @@ import os
 import io
 import json
 import re
+
+
+
+
 import base64
 import streamlit as st
 from google import genai
@@ -717,3 +721,7 @@ if prompt := st.chat_input("seni gozduyurem asko. . ."):
                 speak_ai_reply(response.text, lang=speak_lang, rate=speech_rate, pitch=pitch_val, voice_hint=voice_hint_val)
         except Exception as e:
             st.error(f"Xəta: {str(e)}")
+st.markdown(
+    '<div style="position:fixed; bottom:14px; right:18px; z-index:9999; font-size:13px; font-weight:600; opacity:0.9;">By; H.Mediss 🤍</div>',
+    unsafe_allow_html=True,
+)
